@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hart Household Budget — Know where every dollar goes</title>
+<meta name="description" content="A household budget site for the Hart family: track spending, keep budgets, grow savings goals, and see three months of reports. Works offline, data stays in your browser.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">◆ Hart Household Budget</a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/goals" data-nav="goals">Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <button class="reset-btn" id="reset-demo" type="button" title="Restore the original example figures">Reset demo data</button>
+</header>
+<main id="view" class="view" aria-live="polite"></main>
+<footer class="foot">
+  <p><strong>Hart Household Budget</strong> — built for one family to see where every dollar goes. No accounts, no cloud: your figures live in this browser only. Works offline from its own files.</p>
+  <p class="foot-nav"><a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> · <a href="#/goals">Goals</a> · <a href="#/reports">Reports</a></p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
